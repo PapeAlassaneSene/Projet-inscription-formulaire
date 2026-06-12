@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>                 
+    <section class="page_1">
+        <div class="form_parti_1">
+            <div class="logo">
+                <img src="image/logo SMI.png" alt="" width="100px">
+                <div>
+                    <h2>Sup'Management <br>Intelligensia</h2>
+                    <p>Cultivons ensemble votre <br>réussite managériale</p>
+                </div>
+            </div>
+            <h3>Plongez dans un <br>ecosystème <br>d'apprentissage unique</h3>
+            <p>Notre ecole fusion l'intelligence manageriale avec les principes d'un developpement durable, creant un evironnement ou chaque etudient peut s'epanouir et grandir.</p>
+            <h4>Notre philosophie educative</h4>
+            <div class="block">
+                <div class="petit_block"></div>
+                <div class="block_text">
+                    <h5>Croissance durable</h5>
+                    <p>Un apprentissage qui s'incrit dans la duree et prepare <br>l'avenir</p>
+                </div>
+            </div>
+            <div class="block">
+                <div class="petit_block"></div>
+                <div class="block_text">
+                    <h5>Croissance durable</h5>
+                    <p>Un apprentissage qui s'incrit dans la duree et prepare <br>l'avenir</p>
+                </div>
+            </div>
+            <div class="block">
+                <div class="petit_block"></div>
+                <div class="block_text">
+                    <h5>Croissance durable</h5>
+                    <p>Un apprentissage qui s'incrit dans la duree et prepare <br>l'avenir</p>
+                </div>
+            </div>
+        </div>
+        <div class="form_parti_2">
+            <form action="" id="connexion">
+                <div id="button">
+                    <button onclick="connexion()" class="btn1">Connexion</button>
+                    <button onclick="inscription()" class="btn2">Inscription</button>
+                </div>
+                <h2>Bienvenue de retour</h2>
+                <p>Reconnectez-vous a votre ecosystème d'apprentissage</p><br>
+
+                <label for="email">Address email</label><br>
+                <input type="email" name="email" id="email" placeholder="etudiant@supmanagement.edu" required><br><br>
+
+                <label for="mot_de_pass">Mot de pass</label><br>
+                <input type="password" name="mot_de_passe" id="mot_de_pass" placeholder="votre mot de pass" required><br><br>
+
+                <input type="checkbox" name="checkbox" id="checkbox" value="checkbox">
+                <label for="checkbox">Se souvenir de moi</label>
+                <a href="" class="lien1">Mot de pass oublier ?</a> <br>        
+
+                <input type="submit" value="se connecter" id="se_connecter"><br>
+                <p>Ou connecter vous avec</p>
+                <div class="trois-point">
+                    <div class="fin"></div>
+                    <div class="fin"></div>
+                    <div class="fin"></div>
+                </div>
+                <p>Nouveau dans notre ecosystème ? <a href="#" class="lien2" onclick="inscription()">Creer un compte</a></p>
+            </form>
+            <form action="" id="inscription">
+                <div id="button">
+                    <button onclick="connexion()" class="btn1">Connexion</button>
+                    <button onclick="inscription()" class="btn2">Inscription</button>
+                </div>
+                <h2>Rejoingez notre communaute</h2>
+                <p>Plantez les graines de votre succes manageriale</p><br>
+
+                <label for="nom_complet">Nom complet</label><br>
+                <input type="text" name="nom_complet" id="nom_complet" placeholder="votre nom et prenom" required><br>
+
+                <label for="email">Address email</label><br>
+                <input type="email" name="email" id="email" placeholder="etudiant@supmanagement.edu" required><br>
+
+                <label for="mot_de_pass">Mot de pass</label><br>
+                <input type="password" name="mot_de_passe" id="mot_de_pass" placeholder="votre mot de pass" required><br>
+                
+                <label for="mot_de_pass">Cofirmez le mot de pass</label><br>
+                <input type="password" name="mot_de_passe" id="mot_de_pass" placeholder="Confirmez votre mot de pass" required><br>
+
+                <label for="">Programme d'Etude</label>
+                <select name="" id="">
+                    <option value="">Selectionnez un programme</option>
+                    <option value="">Informatique de gestipn</option>
+                    <option value="">Comptabilite de gestipn</option>
+                    <option value="">Transport logistique</option>
+                </select><br>
+
+                <label for="nom_complet">Centre d'interet (optionnel)</label><br>
+                <input type="text" name="nom_complet" id="nom_complet" placeholder="developpement durable, RSE, Economie..."><br>
+                                   
+                <input type="checkbox" name="checkbox" id="checkbox" value="checkbox">
+                <label for="checkbox">j'accepte les <a href="#">condition d'utilisation </a></label><br><br>
+                <input type="submit" value="Planter mon avenir"><br><br>
+                <p>Ou inscrivez vous avec</p>
+
+            </form>
+        </div>
+    </section>
+</body>
+</html>

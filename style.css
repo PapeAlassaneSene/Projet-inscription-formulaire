@@ -1,0 +1,155 @@
+body{
+    color: white;
+    background-color: #d6e6c2ce;
+}
+.page_1{
+    display: flex;
+    justify-content: center;
+    margin: 15px;
+}
+.form_parti_1{
+    background-color: #8a9a70d2;
+    width: 25%;
+    padding: 25px;
+    border: 1px solid white;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius:15px ;
+    box-shadow: 0 0 9px #5e9209;
+}
+.form_parti_1 p{
+    color: rgba(255, 255, 255, 0.664);
+}
+.logo{
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+}
+ h2, p {
+    margin: 5px;
+} 
+p{
+    font-size: 13px;
+    line-height: 1.5;
+}
+.block p{
+    font-size: 11px;
+}                                        
+.block{
+    background-color: rgba(255, 255, 255, 0.116);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.411);    
+    border-radius: 5px;
+    padding: 5px 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 9px #5e9209;
+}
+.petit_block{
+    width: 30px;
+    height: 30px;
+    background-color: rgba(255, 255, 255, 0.288);
+    border-radius: 8px;
+}
+.block_text h5, .block_text{
+    margin:2px 0;
+}
+.form_parti_2{
+    background-color: #ffffffda;
+    width: 25%;
+    padding: 25px;
+    color: #3b462aee;
+    border: 1px solid white;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius:15px;
+    box-shadow: 0 0 9px #5e9209;
+}
+.form_parti_2 h2, .form_parti_2 p{
+    text-align: center;
+}
+
+.form_parti_2 button{
+    width: 50%;
+    color: #3b462aee;
+    margin-bottom: 20px;
+    padding: 10px 0;
+    border: none;
+    background-color: #d6e6c27c;
+    transition: 1s;
+}
+#button{
+    display: flex;
+}
+#connexion button{
+    margin-top: 20%;
+    transition: 5s;
+}
+#connexion #button .btn1{
+    background-color: #ffffffda;
+    box-shadow: 0px 0px 5px rgba(23, 26, 24, 0.781);
+}
+#inscription #button .btn2{
+    background-color: #ffffffda;
+    box-shadow: 0px 0px 5px rgba(23, 26, 24, 0.781);
+}
+
+input:not([type="checkbox"]){
+    width: 90%;
+    padding: 10px 0px 10px 25px;
+    margin: 10px 0;
+    border: none;
+    background-color: #d6e6c27c;
+    border-radius: 10px;
+    box-shadow: 0 0 9px #5e9209;
+}
+select{
+    width: 97%;
+    padding: 10px 0px 10px 25px;
+    margin: 10px 0;
+    border: none;
+    background-color: #d6e6c27c;
+    border-radius: 10px;
+    box-shadow: 0 0 9px #5e9209;
+}
+label{
+    font-size: 15px;
+}
+
+.lien1{
+    text-decoration: none;
+    color: black;
+    font-size: 13px;
+    padding-left: 80px;
+}
+.lien2{
+    text-decoration: none;
+    color: black;
+    font-weight: 800;
+}
+input[type="submit"]{
+    width: 100%;
+    padding: 8px 0;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    background-color: #8a9a70;;
+}
+.trois-point{
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.fin{
+    width: 30px;
+    height: 30px;
+    background-color: transparent;
+    border-radius: 100%;
+    box-shadow: 0 0 5px #d6e6c2ec;
+}
+#inscription{
+    display: none;
+}
+label[for="checkbox"]{
+    font-size: 13px;
+}
